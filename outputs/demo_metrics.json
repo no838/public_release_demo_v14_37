@@ -1,0 +1,19 @@
+{
+  "sample_definition": "strict_public_core",
+  "group_mode": "within_market",
+  "threshold": "0.2",
+  "precision_at_20pct": {
+    "pathway_score": 0.6285714285714286,
+    "exposure_only": 0.20952380952380953,
+    "past_persistence": 0.5952380952380952,
+    "markov_retention": 0.5476190476190476
+  },
+  "false_discovery_rate": {
+    "pathway_score": 0.37142857142857144,
+    "exposure_only": 0.7904761904761904,
+    "past_persistence": 0.4047619047619048,
+    "markov_retention": 0.4523809523809524
+  },
+  "leave_one_market_rows": 5,
+  "source_rows": 48
+}
